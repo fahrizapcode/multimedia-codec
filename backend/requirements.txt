@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+Pillow
+pydub
+opencv-python
+ffmpeg-python
+python-multipart
+numpy
